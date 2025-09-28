@@ -1,0 +1,10 @@
+README.md
+app.py
+ingest.py
+pyproject.toml
+pdf_rag_financials.egg-info/PKG-INFO
+pdf_rag_financials.egg-info/SOURCES.txt
+pdf_rag_financials.egg-info/dependency_links.txt
+pdf_rag_financials.egg-info/entry_points.txt
+pdf_rag_financials.egg-info/requires.txt
+pdf_rag_financials.egg-info/top_level.txt

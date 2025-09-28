@@ -1,0 +1,33 @@
+[project]
+name = "pdf-rag-financials"
+version = "0.1.0"
+description = "RAG over local PDF financial reports using LangChain + FAISS + Groq/HF, deployable on HF Spaces with uv."
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.3.2",
+  "langchain-community>=0.3.1",
+  "langchain-groq>=0.1.5",
+  "langchain-text-splitters>=0.3.0",
+  "faiss-cpu>=1.8.0.post1",
+  "sentence-transformers>=3.0.1",
+  "pymupdf>=1.24.5",
+  "pydantic>=2.8.2",
+  "gradio>=4.44.0",
+  "python-dotenv>=1.0.1",
+  "uvicorn>=0.30.6",
+]
+
+[project.scripts]
+ingest = "ingest:main"
+app = "app:main"
+
+[tool.uv]
+package = true
+
+# Use setuptools so editable installs work for single-file modules
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["ingest", "app"]
